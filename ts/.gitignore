@@ -1,0 +1,4 @@
+*wallet.json
+wallet/
+node_modules
+yarn.lock
